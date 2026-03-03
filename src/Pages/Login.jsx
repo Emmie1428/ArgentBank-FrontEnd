@@ -1,8 +1,11 @@
-
+import FormSignIn from "../Composants/FormSignIn"
 
 function Login () {
     return (
-        <div>Login</div>
+        <div>Login
+            <FormSignIn />
+        </div>
+
     )
 }
 
