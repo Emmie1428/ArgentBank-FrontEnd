@@ -2,7 +2,7 @@ import FormSignIn from "../Composants/FormSignIn"
 
 function Login () {
     return (
-        <div>Login
+        <div className="main bg-dark">
             <FormSignIn />
         </div>
 
