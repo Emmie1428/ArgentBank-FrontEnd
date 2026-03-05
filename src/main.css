@@ -251,13 +251,31 @@ body {
   flex: 1;
 }
 
+.header-welcome {
+  padding-top: 20px;
+}
+
 .edit-button {
   border-color: #00bc77;
   background-color: #00bc77;
   color: #fff;
   font-weight: bold;
-  padding: 10px;
+  padding: 5px;
 }
+
+.edit-wrapper {
+  display: grid;
+  grid-gap: 20px;
+  width: fit-content;
+  grid-auto-flow: column;
+  justify-self: center;
+}
+
+.input-edit-placeholder {
+  padding: 5px;
+  font-size: 1.2rem;
+}
+
 
 .header {
   color: #fff;

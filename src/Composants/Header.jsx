@@ -6,6 +6,7 @@ import { logOut } from "../Slices/authSlice"
 function Header () {
 
     const isLogIn = useSelector((state) => state.auth.isLogIn)
+    const firstName = useSelector((state) => state.user.firstName)
 
     const dispatch = useDispatch()
     const handleLogOut = () => {
@@ -15,7 +16,7 @@ function Header () {
 
     return (
         <nav className="main-nav">
-            <Link to="/" className="main-nav-logo" >
+            <Link to="/" className="main-nav-logo" onClick={handleLogOut}>
                 <img
                 className="main-nav-logo-image"
                 src={argentBankLogo}
@@ -30,10 +31,10 @@ function Header () {
                 </Link>
                 ):(
                     <div>
-                        <a className="main-nav-item" href="./user.html">
+                        <Link to="/profile" className="main-nav-item" >
                         <i className="fa fa-user-circle"></i>
-                        Tony
-                        </a>
+                        {firstName}
+                        </Link>
                         <Link to="/" className="main-nav-item" onClick={handleLogOut}>
                         <i className="fa fa-sign-out"></i>
                         Sign Out

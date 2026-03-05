@@ -8,9 +8,15 @@ function FormSignIn () {
     const dispatch = useDispatch()
     const navigate = useNavigate()
 
-    const [email, setEmail] = useState ("")
     const [password, setPassword] = useState("")
     const [error, setError] = useState("")
+    const [rememberMe, setRememberMe] = useState (() => {
+            return localStorage.getItem("rememberedEmail") !== null
+        })
+        /*Vérifie si email dans localStorage donc si cheked*/
+    const [email, setEmail] = useState(() => {
+        return localStorage.getItem("rememberedEmail") || ""
+    })
 
     const handleSubmit = async (e) => {
         e.preventDefault()
@@ -21,14 +27,23 @@ function FormSignIn () {
             const token = response.data.body.token
 
             dispatch(logInSuccess(token))
-            localStorage.setItem("token", token)
+            sessionStorage.setItem("token", token)
+
+            if (rememberMe) {
+                localStorage.setItem("rememberedEmail", email)
+            } else {
+                localStorage.removeItem("rememberedEmail")
+            }
+
             navigate("/profile")
 
         } catch (err) {
             const message = err.response?.data?.message || "Email ou mot de passe incorrect"
-
             setError(message)
             dispatch(logInFailed(message))
+            setEmail("")
+            setPassword("")
+            setRememberMe(false)
         }
     }
 
@@ -56,7 +71,12 @@ function FormSignIn () {
                         />
                 </div>
                 <div className="input-remember">
-                    <input type="checkbox" id="remember-me" />
+                    <input 
+                        type="checkbox" 
+                        id="remember-me"
+                        checked={rememberMe}
+                        onChange={(e) => setRememberMe(e.target.checked)} 
+                        />
                     <label htmlFor="remember-me">Remember me</label>
                 </div>
                 <button type="submit" className="sign-in-button">Sign In</button>
