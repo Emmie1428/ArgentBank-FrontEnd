@@ -4,7 +4,7 @@ import Hero from "../Composants/Hero"
 
 function Home () {
     return (
-        <div>Home
+        <div>
         <Hero />
         <Features />
         </div>
