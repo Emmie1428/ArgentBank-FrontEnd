@@ -1,11 +1,11 @@
 import Features from "../Composants/Features"
-import Hero from "../Composants/Hero"
+import Promo from "../Composants/Promo"
 
 
 function Home () {
     return (
         <div>
-        <Hero />
+        <Promo />
         <Features />
         </div>
     )
