@@ -170,7 +170,6 @@ body {
   background-color: white;
   width: 300px;
   margin: 0 auto;
-  margin-top: 3rem;
   padding: 2rem;
 }
 
@@ -273,13 +272,33 @@ body {
 
 .input-edit-placeholder {
   padding: 5px;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
+  width: 180px;
+}
+
+.editing-button {
+  display: flow;
+  width: 100%;
+  padding: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-color: #00bc77;
+  background-color: #00bc77;
+  color: #fff;
+  margin-top: 15px;
+  margin-left: 0px;
+  width: 90px;
 }
 
 
 .header {
   color: #fff;
   margin-bottom: 2rem;
+  padding-top: 0.2rem;
+}
+
+.account-wrapper {
+  padding-bottom: 2rem;
 }
 
 .transaction-button {
@@ -288,7 +307,6 @@ body {
   padding: 8px;
   font-size: 1.1rem;
   font-weight: bold;
-  margin-top: 1rem;
   border-color: #00bc77;
   background-color: #00bc77;
   color: #fff;
