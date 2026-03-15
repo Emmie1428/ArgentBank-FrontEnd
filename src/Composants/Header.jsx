@@ -11,7 +11,6 @@ function Header () {
     const dispatch = useDispatch()
     const handleLogOut = () => {
         dispatch(logOut())
-        sessionStorage.removeItem("token")
     }
 
     return (
@@ -35,7 +34,7 @@ function Header () {
                         <i className="fa fa-user-circle"></i>
                         {firstName}
                         </Link>
-                        <Link to="/" className="main-nav-item" onClick={handleLogOut}>
+                        <Link to="/login" className="main-nav-item" onClick={handleLogOut}>
                         <i className="fa fa-sign-out"></i>
                         Sign Out
                         </Link>
