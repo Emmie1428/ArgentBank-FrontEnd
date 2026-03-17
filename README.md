@@ -1,16 +1,57 @@
-# React + Vite
+# ArgentBank
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 📖 Description
+Bank app to consult you bank account. Allowed to view certain account or specific transactions and add notes. 
 
-Currently, two official plugins are available:
+## 🛠️ Used technologies
+![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react&logoColor=white)
+![React DOM](https://img.shields.io/badge/React--DOM-19.2.0-61DAFB?logo=react&logoColor=white)
+![React Router DOM](https://img.shields.io/badge/React--Router--DOM-7.13.1-CA4245?logo=reactrouter&logoColor=white)
+![Redux Toolkit](https://img.shields.io/badge/Redux--Toolkit-2.11.2-764ABC?logo=redux&logoColor=white)
+![React Redux](https://img.shields.io/badge/React--Redux-9.2.0-764ABC?logo=redux&logoColor=white)
+![Axios](https://img.shields.io/badge/Axios-1.13.6-5A29E4?logo=axios&logoColor=white)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Installation
 
-## React Compiler
+### ⚠️ Perequisite
+- [Node.js v12](https://nodejs.org/en/)
+- [MongoDB Community Server](https://www.mongodb.com/try/download/community)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Please make sure you have the right versions and download both packages. You can verify this by using the following commands in your terminal:
 
-## Expanding the ESLint configuration
+```bash
+# Check Node.js version
+node --version
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Check Mongo version
+mongo --version
+```
+### BackEnd (API)
+Clone the repo and follow the instructions on README : 
+https://github.com/Emmie1428/ArgentBank-BackEnd
+
+### FrontEnd 
+``` bash
+git clone https://github.com/Emmie1428/ArgentBank-FrontEnd
+npm install
+npm start
+```
+
+## 🌐 Endpoints API
+- POST /user/login  -- Access login 
+- POST /user/signup -- Access signup
+- POST /user/profile -- Access profile. Visualisation of all the accounts, the founds and number of transactions
+- PUT /user/profile --Modification of the first and last name of the user. 
+
+## 👥 Available users (mock)
+### Tony Stark
+- First Name: `Tony`
+- Last Name: `Stark`
+- Email: `tony@stark.com`
+- Password: `password123`
+
+### Steve Rogers
+- First Name: `Steve`,
+- Last Name: `Rogers`,
+- Email: `steve@rogers.com`,
+- Password: `password456`
