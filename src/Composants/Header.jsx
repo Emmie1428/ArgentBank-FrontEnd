@@ -11,6 +11,7 @@ function Header () {
     const dispatch = useDispatch()
     const handleLogOut = () => {
         dispatch(logOut())
+        sessionStorage.removeItem("token")
     }
 
     return (

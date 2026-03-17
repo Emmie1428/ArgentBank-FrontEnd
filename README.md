@@ -1,7 +1,7 @@
 # ArgentBank
 
 ## 📖 Description
-Bank app to consult you bank account. Allowed to view certain account or specific transactions and add notes. 
+A secure banking application that allows you to log in, view your accounts, funds and transactions.
 
 ## 🛠️ Used technologies
 ![React](https://img.shields.io/badge/React-19.2.0-61DAFB?logo=react&logoColor=white)
@@ -38,9 +38,9 @@ npm start
 ```
 
 ## 🌐 Endpoints API
-- POST /user/login  -- Access login 
-- POST /user/signup -- Access signup
-- POST /user/profile -- Access profile. Visualisation of all the accounts, the founds and number of transactions
+- POST /user/login  -- API for Login
+- POST /user/signup -- API for Signup
+- POST /user/profile -- API for fetching a user profile. Visualisation of all the accounts, the founds and number of transactions
 - PUT /user/profile --Modification of the first and last name of the user. 
 
 ## 👥 Available users (mock)

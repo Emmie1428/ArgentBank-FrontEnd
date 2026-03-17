@@ -80,7 +80,7 @@ function FormSignIn () {
                     <label htmlFor="remember-me">Remember me</label>
                 </div>
                 <button type="submit" className="sign-in-button">Sign In</button>
-                {error && <p style={{color: "red"}}>{error}</p>}
+                {error && <p style={{color: "red"}}>Invalid username or password</p>}
             </form>
         </section>
     )
