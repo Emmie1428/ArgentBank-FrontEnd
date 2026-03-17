@@ -112,18 +112,23 @@ paths:
           description: Invalid Fields
         '500':
           description: Internal Server Error
-  /user/transactions:
+  /user/transactions/{accountId}:
     get:
       security:
         - Bearer: []
       tags:
         - Transaction Module
       summary: Get user's transactions
-      description: Retrieves all the transactions of the current month, grouped by account
+      description: Retrieves all the transactions of the current month, for a specific account
       parameters:
         - in: header
           name: Authorization
           description: Attach Bearer JWT token
+          required: true
+          type: string
+        - in: path
+          name: accountId
+          description: ID of the account to filter the transactions
           required: true
           type: string
         - in: query
@@ -132,10 +137,10 @@ paths:
           required: false
           type: string
         - in: query
-          name: accountId
-          description: ID of the account to filter the transactions
+          name: page
+          description: "Number of transactions to organize by pages. Defaults to 100 transactions per page"
           required: false
-          type: string
+          type: integer
       produces:
         - application/json
       responses:
@@ -147,7 +152,7 @@ paths:
           description: Invalid Fields
         '500':
           description: Internal Server Error
-  /user/transactions/{transactionId}:
+  /user/transaction/{transactionId}:
     get:
       security:
         - Bearer: []
